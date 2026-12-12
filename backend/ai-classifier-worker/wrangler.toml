@@ -1,0 +1,11 @@
+name = "syai-ai-classifier"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+LLM_API_URL = "https://api.openai.com/v1/chat/completions"
+LLM_MODEL = "gpt-4o-mini"
+
+# Configure secrets before deploying:
+# npx wrangler secret put API_SECRET
+# npx wrangler secret put LLM_API_KEY   # Optional; falls back cleanly to semantic classifier if unset

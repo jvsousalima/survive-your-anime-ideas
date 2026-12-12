@@ -1,0 +1,188 @@
+{
+  "max_triangles": 6000,
+  "export_dir": "assets/blender_exports",
+  "assets": [
+    {
+      "key": "GiantRobot",
+      "filename": "giant_robot.fbx",
+      "triangles": 800,
+      "blueprint_parts": 46,
+      "dimensions_studs": [
+        20.741,
+        18.278,
+        34.8
+      ],
+      "bytes": 30188,
+      "status": "OK"
+    },
+    {
+      "key": "GiantTRex",
+      "filename": "giant_trex.fbx",
+      "triangles": 336,
+      "blueprint_parts": 28,
+      "dimensions_studs": [
+        10.2,
+        30.422,
+        26.3
+      ],
+      "bytes": 23068,
+      "status": "OK"
+    },
+    {
+      "key": "AlienUFO",
+      "filename": "alien_ufo.fbx",
+      "triangles": 1844,
+      "blueprint_parts": 13,
+      "dimensions_studs": [
+        27.0,
+        27.0,
+        9.182
+      ],
+      "bytes": 41452,
+      "status": "OK"
+    },
+    {
+      "key": "BattleTank",
+      "filename": "battle_tank.fbx",
+      "triangles": 188,
+      "blueprint_parts": 9,
+      "dimensions_studs": [
+        12.2,
+        23.1,
+        7.6
+      ],
+      "bytes": 20988,
+      "status": "OK"
+    },
+    {
+      "key": "GiantZombie",
+      "filename": "giant_zombie.fbx",
+      "triangles": 96,
+      "blueprint_parts": 8,
+      "dimensions_studs": [
+        13.6,
+        8.4,
+        18.5
+      ],
+      "bytes": 18572,
+      "status": "OK"
+    },
+    {
+      "key": "GiantShark",
+      "filename": "giant_shark.fbx",
+      "triangles": 444,
+      "blueprint_parts": 11,
+      "dimensions_studs": [
+        12.658,
+        28.96,
+        11.195
+      ],
+      "bytes": 23756,
+      "status": "OK"
+    },
+    {
+      "key": "ToriiGateShrine",
+      "filename": "torii_gate_shrine.fbx",
+      "triangles": 284,
+      "blueprint_parts": 13,
+      "dimensions_studs": [
+        21.638,
+        2.7,
+        18.577
+      ],
+      "bytes": 19756,
+      "status": "OK"
+    },
+    {
+      "key": "PagodaRoofTier",
+      "filename": "pagoda_roof_tier.fbx",
+      "triangles": 136,
+      "blueprint_parts": 10,
+      "dimensions_studs": [
+        20.717,
+        20.499,
+        11.8
+      ],
+      "bytes": 19500,
+      "status": "OK"
+    },
+    {
+      "key": "TruckKun",
+      "filename": "truck_kun.fbx",
+      "triangles": 428,
+      "blueprint_parts": 17,
+      "dimensions_studs": [
+        7.22,
+        14.325,
+        7.3
+      ],
+      "bytes": 23676,
+      "status": "OK"
+    },
+    {
+      "key": "AnimeKatana",
+      "filename": "anime_katana.fbx",
+      "triangles": 164,
+      "blueprint_parts": 11,
+      "dimensions_studs": [
+        1.12,
+        1.603,
+        7.757
+      ],
+      "bytes": 19772,
+      "status": "OK"
+    },
+    {
+      "key": "DemonGreatsword",
+      "filename": "demon_greatsword.fbx",
+      "triangles": 104,
+      "blueprint_parts": 8,
+      "dimensions_studs": [
+        0.658,
+        3.309,
+        9.075
+      ],
+      "bytes": 17980,
+      "status": "OK"
+    },
+    {
+      "key": "FloatingObelisk",
+      "filename": "floating_obelisk.fbx",
+      "triangles": 96,
+      "blueprint_parts": 8,
+      "dimensions_studs": [
+        5.617,
+        5.617,
+        13.05
+      ],
+      "bytes": 17964,
+      "status": "OK"
+    },
+    {
+      "key": "CursedWheel",
+      "filename": "cursed_wheel.fbx",
+      "triangles": 876,
+      "blueprint_parts": 29,
+      "dimensions_studs": [
+        11.6,
+        11.6,
+        1.04
+      ],
+      "bytes": 25340,
+      "status": "OK"
+    },
+    {
+      "key": "ColossalCrownMask",
+      "filename": "colossal_crown_mask.fbx",
+      "triangles": 144,
+      "blueprint_parts": 12,
+      "dimensions_studs": [
+        7.571,
+        3.65,
+        8.704
+      ],
+      "bytes": 18732,
+      "status": "OK"
+    }
+  ]
+}
